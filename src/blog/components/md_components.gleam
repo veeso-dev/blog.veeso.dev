@@ -139,6 +139,7 @@ fn li(children: List(Element(msg))) -> Element(msg) {
     [
       components.classes([
         "text-lg",
+        "font-light",
         "py-2",
         "text-gray-700",
         "dark:text-gray-100",
