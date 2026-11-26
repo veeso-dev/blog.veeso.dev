@@ -17,7 +17,7 @@ const linkedin_url = "https://www.linkedin.com/in/christian-visintin/"
 
 const rss_url = "/rss/en.xml"
 
-const about_url = "https://www.veeso.me/"
+const about_url = "https://www.veeso.dev/"
 
 /// Render the site topbar with logo, navigation, and social links.
 pub fn topbar() -> Element(msg) {

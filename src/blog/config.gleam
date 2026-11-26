@@ -57,7 +57,7 @@ pub fn config() -> config.Config(Nil) {
     |> atom_feed.author(atom_feed.Person(
       name: "Christian Visintin",
       email: option.Some("christian.visintin@veeso.dev"),
-      uri: option.Some("https://veeso.me"),
+      uri: option.Some("https://veeso.dev"),
     ))
     |> atom_feed.output("/atom/en.xml")
     |> atom_feed.serialize(serialize_atom_feed_item)
@@ -151,7 +151,7 @@ fn serialize_atom_feed_item(
       atom_feed.Person(
         name: "Christian Visintin",
         email: option.Some("christian.visintin@veeso.dev"),
-        uri: option.Some("https://veeso.me"),
+        uri: option.Some("https://veeso.dev"),
       ),
     ],
     content: option.None,
