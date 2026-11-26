@@ -13,11 +13,11 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
-      - uses: erlef/setup-beam@fc68ffb90438ef2936bbb3251622353b3dcb2f93 # v1.24.0
+      - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1.24.1
         with:
           otp-version: "28"
           gleam-version: "1.19.2"
@@ -26,11 +26,14 @@ jobs:
       - run: gleam deps download
       - run: gleam run
 
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+      - name: Check build output
+        run: test -s dist/index.html
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: "24"
 
-      - run: npm install -g vercel
+      - run: npm install -g vercel@65.14.0 # zizmor: ignore[adhoc-packages] version pinned, repo has no Node lockfile
 
       - name: Deploy production
         if: github.ref == 'refs/heads/main' && github.event_name == 'push'
@@ -38,6 +41,10 @@ jobs:
         env:
           VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
           VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+
+      - name: Smoke test
+        if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+        run: curl --fail --silent --show-error --retry 5 --retry-all-errors --output /dev/null https://blog.veeso.dev/
 
       - name: Deploy preview
         if: github.event_name == 'pull_request'
