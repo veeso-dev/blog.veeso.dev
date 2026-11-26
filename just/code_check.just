@@ -25,3 +25,8 @@ check:
   just fmt_check
   just check_types
   just test
+
+# Add reading time to blog posts.
+add_reading_time:
+    python3 scripts/add_reading_time.py
+    just fmt
