@@ -1,5 +1,5 @@
 name = "blog"
-version = "2026.1126.1659"
+version = "2026.1129.1515"
 links = [{ title = "Website", href = "https://blog.veeso.dev" }]
 repository = { type = "github", user = "veeso-dev", repo = "blog.veeso.dev" }
 description = "My personal blog built with Gleam and Lustre."
