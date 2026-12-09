@@ -4,7 +4,7 @@ title: "Home automation on ESP32 in the age of AI"
 description: "From IBM Watson to esp-agent: a Rust library for local AI on ESP32"
 author: "veeso"
 featured_image: featured.jpeg
-category: rust-projects
+category: embedded-ai
 reading_time: "12"
 ---
 
