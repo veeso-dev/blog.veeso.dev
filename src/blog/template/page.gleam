@@ -17,8 +17,6 @@ const author_name = "Christian Visintin"
 
 const twitter_handle = "@veeso_dev"
 
-const fediverse_creator = "@veeso_dev@hachyderm.io"
-
 const umami_website_id = "35191136-8fde-4daf-9973-d645371de67d"
 
 /// Configuration for rendering a page.
@@ -107,15 +105,6 @@ fn head(config: PageConfig) -> Element(msg) {
     html.meta([
       attribute.name("twitter:description"),
       attribute.content(config.description),
-    ]),
-    // Fediverse
-    html.meta([
-      attribute.name("fediverse:creator"),
-      attribute.content(fediverse_creator),
-    ]),
-    html.link([
-      attribute.rel("me"),
-      attribute.href("https://hachyderm.io/@veeso_dev"),
     ]),
     // Featured image (OG image + twitter large card + preload)
     featured_image_meta(config.featured_image),

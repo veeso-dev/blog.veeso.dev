@@ -170,22 +170,6 @@ fn article_footer(post: post.Post(msg)) -> Element(msg) {
               ],
               [element.text("Discover more")],
             ),
-            html.a(
-              [
-                attribute.href("https://hachyderm.io/@veeso_dev"),
-                components.classes([
-                  "font-medium",
-                  "text-brand",
-                  "dark:text-gray-200",
-                  "underline",
-                  "hover:no-underline",
-                ]),
-              ],
-              [
-                svg.mastodon(20),
-                element.text("Follow me on Mastodon"),
-              ],
-            ),
             share_buttons(post.url, post.title),
           ],
         ),
