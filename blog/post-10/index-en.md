@@ -58,7 +58,7 @@ BUT, in the last few years, things have started to change with the development, 
 
 These devices have become an interesting geek tools for solo miners, quite fun to place on your desk, but at the same time an army of little ants against the centralization of bitcoin mining.
 
-These devices runs on ESP32, which is a micro-controller device with a very little hash rate capability, and run on **public pools**, which are coordinated Bitcoin mining pool setten up by volounteers. Everybody can partecipate to the pool connecting a miner and can be able to win a block. If you win the block, congratulations, you've won the current mining prize, which until April 2024 will be of `6.25BTC` and will become `3.125BTC` until the next halving.
+These devices runs on ESP32, which is a micro-controller device with a very little hash rate capability, and run on **public pools**, which are coordinated Bitcoin mining pool setten up by volounteers. Everybody can partecipate to the pool connecting a miner and can be able to win a block. If you win the block, congratulations, you've won the current mining prize, which since the April 2024 halving is `3.125BTC` and will become `1.5625BTC` at the next halving (expected around 2028).
 
 I need to specify that the hashrate of a **NerdMiner** for example, is about 75KH/s, which is 75.000 Hash per second. An average miner ASIC may have 100 TH/s, which **is 100.000.000.000.000 Hash** per second.
 
